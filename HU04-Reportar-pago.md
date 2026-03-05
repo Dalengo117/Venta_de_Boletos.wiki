@@ -1,7 +1,7 @@
 | Identificador | HU04 |
 |---------------|------|
 | **Nombre** | Reportar pago |
-| **Descripción** | Como comprador, quiero ingresar mi número de identificación y registrar el número de comprobante de pago de mis boletas reservadas, para que el sistema valide el pago y confirme mi compra. |
+| **Descripción** | Como usuario, quiero ingresar mi número de identificación y registrar el número de comprobante de pago de mis boletas reservadas, para que el sistema valide el pago y confirme mi compra. |
 | **Criterios de aceptación** | * Al ingresar la identificación, mostrar las reservas en estado RESERVADA del comprador |
 | | * Mostrar para cada reserva: evento, zona, cantidad, total a pagar y tiempo restante para pagar |
 | | * Permitir seleccionar una reserva e ingresar número de comprobante |
