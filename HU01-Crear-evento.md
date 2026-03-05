@@ -8,10 +8,7 @@
 | | * Todos los campos obligatorios deben estar diligenciados (nombre, fecha, hora, lugar, patrocinador, total boletas, boletas por zona) |
 | | * Al guardar, el evento debe quedar disponible en el listado de eventos |
 | **Mockup / Interfaz** |
-<img width="851" height="559" alt="imagen_2026-03-05_092733838" src="https://github.com/user-attachments/assets/99a2be8c-7fed-4443-b9f4-62ecc593749f" />
-|||
-<img width="827" height="452" alt="image" src="https://github.com/user-attachments/assets/7781faf6-8dcf-4b48-8328-780130c0430c" />
-|||
-<img width="833" height="338" alt="image" src="https://github.com/user-attachments/assets/9a1357de-6835-4124-8377-2b49196cda6f" />|
-||| *Imagen referente: Formulario con campos para nombre, fecha, hora, lugar, patrocinador, total boletas y distribución por zonas* |
+<img width="851" height="559" alt="imagen_2026-03-05_092733838" src="https://github.com/user-attachments/assets/99a2be8c-7fed-4443-b9f4-62ecc593749f" />|
+||<img width="827" height="452" alt="image" src="https://github.com/user-attachments/assets/7781faf6-8dcf-4b48-8328-780130c0430c" />|
+||<img width="833" height="338" alt="image" src="https://github.com/user-attachments/assets/9a1357de-6835-4124-8377-2b49196cda6f" />|
 | **Autor** | Desarrollador |
