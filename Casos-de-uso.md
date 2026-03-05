@@ -2,7 +2,7 @@
 
 | Código | Nombre corto | Prioridad | Enlace |
 |--------|---------------|-----------|--------|
-| **CU01** | Crear evento | Alta | [Ver detalle →](CU01-Crear-evento) |
+| [**CU01**](CU01-Crear-evento) | Crear evento | Alta |  |
 | **CU02** | Ver eventos disponibles | Alta | [Ver detalle →](CU02-Ver-eventos-disponibles) |
 | **CU03** | Comprar boletas | Alta | [Ver detalle →](CU03-Comprar-boletas) |
 | **CU04** | Reportar pago | Media | [Ver detalle →](CU04-Reportar-pago) |
