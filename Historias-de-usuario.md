@@ -1,5 +1,3 @@
-# Historias de Usuario
-
 | Código | Nombre | PU | Prioridad | Responsable |
 |--------|--------|-----|-----------|-------------|
 | [HU01](HU01-Crear-evento) | Crear evento | M | Alta | @Vinni |
