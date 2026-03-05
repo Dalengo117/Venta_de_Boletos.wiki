@@ -1,10 +1,10 @@
 # Casos de Uso
 
-| Código | Nombre corto | Prioridad | Enlace |
-|--------|---------------|-----------|--------|
-| [**CU01**](CU01-Crear-evento) | Crear evento | Alta |  |
-| **CU02** | Ver eventos disponibles | Alta | [Ver detalle →](CU02-Ver-eventos-disponibles) |
-| **CU03** | Comprar boletas | Alta | [Ver detalle →](CU03-Comprar-boletas) |
-| **CU04** | Reportar pago | Media | [Ver detalle →](CU04-Reportar-pago) |
-| **CU05** | Ver mis compras | Media | [Ver detalle →](CU05-Ver-mis-compras) |
-| **CU06** | Liberar reservas vencidas | Baja | [Ver detalle →](CU06-Liberar-reservas-vencidas) |
+| Código | Nombre corto | Prioridad |
+|--------|---------------|-----------|
+| [**CU01**](CU01-Crear-evento) | Crear evento | Alta |
+| [**CU02**](CU02-Ver-eventos-disponibles) | Ver eventos disponibles | Alta |
+| [**CU03**](CU03-Comprar-boletas) | Comprar boletas | Alta |
+| [**CU04**](CU04-Reportar-pago) | Reportar pago | Media |
+| [**CU05**](CU05-Ver-mis-compras) | Ver mis compras | Media |
+| [**CU06**](CU06-Liberar-reservas-vencidas) | Liberar reservas vencidas | Baja |
