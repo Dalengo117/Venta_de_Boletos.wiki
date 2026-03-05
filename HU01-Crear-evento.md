@@ -8,5 +8,5 @@
 | | * Todos los campos obligatorios deben estar diligenciados (nombre, fecha, hora, lugar, patrocinador, total boletas, boletas por zona) |
 | | * Al guardar, el evento debe quedar disponible en el listado de eventos |
 | **Mockup / Interfaz** | ![Formulario de creación de evento](imagenes/crear-evento-mockup.png) |
-| | *Imagen referente: Formulario con campos para nombre, fecha, hora, lugar, patrocinador, total boletas y distribución por zonas.* |
+| | *Imagen referente: Formulario con campos para nombre, fecha, hora, lugar, patrocinador, total boletas y distribución por zonas* |
 | **Autor** | Desarrollador |
