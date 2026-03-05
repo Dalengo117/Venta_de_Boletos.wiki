@@ -1,17 +1,22 @@
+# Versión Actual
+## Análisis
+- [Requerimientos](requerimientos)
+- [Lista de Historias de usuario](lista-de-historias-de-usuario)
+
+# Versión pasada
+
 ## Modelo Conceptual
 - [Enunciado del proyecto](enunciado-del-proyecto)
-<!-- - [Modelo Conceptual](modelo-conceptual) -->
+- [Modelo Conceptual](modelo-conceptual)
 
-### Análisis
-- [Requerimientos](requerimientos)
+## Análisis
 - [Casos de Uso](casos-de-uso)
-- [Lista de Historias de usuario](lista-de-historias-de-usuario)
 - [Backlog](backlog)
 
-### Diseño UML de la solución
+## Diseño UML de la solución
 - [Diseño UML de la solución](diseno-uml)
 
-### Formatos
+## Formatos
 - [F01 Listado de requerimientos](f01-listado-requerimientos)
 - [F02 Casos de uso](f02-casos-de-uso)
 - [F03 Caso de uso](f03-caso-de-uso)
