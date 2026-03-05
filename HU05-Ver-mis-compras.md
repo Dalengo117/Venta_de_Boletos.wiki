@@ -1,7 +1,7 @@
 | Identificador | HU05 |
 |---------------|------|
 | **Nombre** | Ver mis compras |
-| **Descripción** | Como comprador, quiero consultar el listado de todas mis compras de boletas, con su estado actual (reservada, pagada, cancelada), para poder hacer seguimiento a mis reservas y pagos. |
+| **Descripción** | Como usuario, quiero consultar el listado de todas mis compras de boletas, con su estado actual (reservada, pagada, cancelada), para poder hacer seguimiento a mis reservas y pagos. |
 | **Criterios de aceptación** | * Solicitar número de identificación del comprador |
 | | * Mostrar todas las compras asociadas a esa identificación |
 | | * Ordenar las compras por fecha de reserva (más reciente primero) |
