@@ -1,7 +1,7 @@
 | Identificador | HU03 |
 |---------------|------|
 | **Nombre** | Comprar boletas |
-| **Descripción** | Como comprador, quiero seleccionar un evento, elegir la zona y cantidad de boletas (máximo 10 por zona), ingresar mi nombre e identificación, seleccionar método de pago (tarjeta crédito, débito o PSE), para poder reservar mis boletas y asegurar mi asistencia al evento. |
+| **Descripción** | Como usuario, quiero seleccionar un evento, elegir la zona y cantidad de boletas (máximo 10 por zona), ingresar mi nombre e identificación, seleccionar método de pago (tarjeta crédito, débito o PSE), para poder reservar mis boletas y asegurar mi asistencia al evento. |
 | **Criterios de aceptación** | * Validar que la cantidad solicitada no exceda las boletas disponibles en la zona |
 | | * Validar que la cantidad por zona sea entre 1 y 10 boletas |
 | | * Permitir agregar múltiples zonas a la misma compra |
