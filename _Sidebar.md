@@ -3,7 +3,7 @@
 - [Requerimientos](requerimientos)
 - [Lista de Historias de usuario](lista-de-historias-de-usuario)
 
-# Versión Pasada
+# Versión Anterior
 
 ## Modelo Conceptual
 - [Enunciado del proyecto](enunciado-del-proyecto)
