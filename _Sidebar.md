@@ -5,7 +5,7 @@
 ### Análisis
 - [Requerimientos](requerimientos)
 - [Casos de Uso](casos-de-uso)
-- [Historias de usuario](historias-de-usuario)
+- [Lista de Historias de usuario](historias-de-usuario)
 - [Backlog](backlog)
 
 ### Diseño UML de la solución
