@@ -1,16 +1,13 @@
 # Versión Actual
 ## Modelo Conceptual
 - [Enunciado del proyecto](enunciado-del-proyecto)
+- [Modelo Conceptual](modelo-conceptual)
 
 ## Análisis
 - [Requerimientos](requerimientos)
 - [Lista de Historias de usuario](lista-de-historias-de-usuario)
 
 # Versión Anterior
-
-## Modelo Conceptual
-- [Modelo Conceptual](modelo-conceptual)
-
 ## Análisis
 - [Casos de Uso](casos-de-uso)
 - [Backlog](backlog)
