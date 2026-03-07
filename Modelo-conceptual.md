@@ -1,4 +1,6 @@
-<img width="4023" height="4463" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/65334bde-c6e1-4b4c-899b-9dddfc95d8cc" />
+
+<img width="521" height="594" alt="imagen_2026-03-07_100755218" src="https://github.com/user-attachments/assets/38dd05c1-1396-47a0-a588-975fdb1f8f91" />
+
 
 | Concepto | Descripción | Observaciones |
 |----------|-------------|---------------|
