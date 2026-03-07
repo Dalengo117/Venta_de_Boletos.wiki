@@ -9,4 +9,4 @@
 | | * Si no hay eventos, mostrar mensaje "No hay eventos disponibles en este momento" |
 | **Mockup / Interfaz** |<img width="1331" height="678" alt="image" src="https://github.com/user-attachments/assets/3f9c82fd-6108-4cef-9720-2511955fe702" />|
 | |  |
-| **Autor** | Desarrollador |
+| **Autor** | Daniel |
