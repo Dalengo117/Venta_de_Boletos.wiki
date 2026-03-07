@@ -12,4 +12,4 @@
 | **Mockup / Interfaz** |<img width="732" height="820" alt="image" src="https://github.com/user-attachments/assets/327c5cec-3b38-4e84-a798-4d482e82e937" />|
 | | <img width="753" height="830" alt="image" src="https://github.com/user-attachments/assets/058abafd-dc95-4276-a02e-0f515c0c7ea0" />|
 ||<img width="569" height="807" alt="image" src="https://github.com/user-attachments/assets/9c69195c-3925-421f-a9b1-bfd715a138a6" />|
-| **Autor** | Desarrollador |
+| **Autor** | Luis |
