@@ -1,4 +1,7 @@
 # Versión Actual
+## Modelo Conceptual
+- [Enunciado del proyecto](enunciado-del-proyecto)
+
 ## Análisis
 - [Requerimientos](requerimientos)
 - [Lista de Historias de usuario](lista-de-historias-de-usuario)
@@ -6,7 +9,6 @@
 # Versión Anterior
 
 ## Modelo Conceptual
-- [Enunciado del proyecto](enunciado-del-proyecto)
 - [Modelo Conceptual](modelo-conceptual)
 
 ## Análisis
