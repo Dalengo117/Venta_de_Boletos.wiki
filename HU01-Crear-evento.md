@@ -9,4 +9,4 @@
 | | * Al guardar, el evento debe quedar disponible en el listado de eventos |
 | **Mockup / Interfaz** |<img width="903" height="568" alt="image" src="https://github.com/user-attachments/assets/03ec9886-e150-445d-9cfa-a2b9bf90c2ef" />|
 ||<img width="886" height="740" alt="image" src="https://github.com/user-attachments/assets/dc116bb9-c705-412a-8594-78b525c1d82a" />|
-| **Autor** | Desarrollador |
+| **Autor** | Daniel |
