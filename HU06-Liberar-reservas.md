@@ -8,5 +8,5 @@
 | | * Liberar las boletas asociadas (incrementar disponibilidad en las zonas correspondientes) |
 | | * Registrar en un log las reservas canceladas para auditoría |
 | | * El tiempo de expiración (24 horas) debe ser configurable en archivo de propiedades |
-| **Mockup / Interfaz** | *No aplica - Proceso automático de sistema* |
-| **Autor** | Desarrollador |
+| **Mockup / Interfaz** | N/A |
+| **Autor** | Daniel |
