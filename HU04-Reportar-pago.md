@@ -9,8 +9,7 @@
 | | * Si el pago es exitoso, cambiar estado a PAGADA |
 | | * Si la reserva tiene más de 24 horas, mostrar mensaje "Reserva expirada" |
 | | * Mostrar mensaje de confirmación del pago |
-| **Mockup / Interfaz** |<img width="747" height="816" alt="image" src="https://github.com/user-attachments/assets/fca6af2d-9f63-4392-95e3-72bccbbfd026" />|
-| |<img width="551" height="796" alt="image" src="https://github.com/user-attachments/assets/a4f0af9b-e9a9-4ed5-9e74-31ed6f7afd11" />|
-| |<img width="373" height="454" alt="image" src="https://github.com/user-attachments/assets/81e2c35a-7f15-45ea-bf2c-13cb43f7106c" />|
-| |<img width="1140" height="413" alt="image" src="https://github.com/user-attachments/assets/2eea1367-cac3-4e61-98e2-b2f5e2bf0293" />|
+| **Mockup / Interfaz** |![WhatsApp Image 2026-03-23 at 12 19 12 PM (3)](https://github.com/user-attachments/assets/1d4e42e8-5a14-42fa-8f70-0bedde70468c)/>
+| | ![WhatsApp Image 2026-03-23 at 12 19 12 PM (4)](https://github.com/user-attachments/assets/6c88ed92-83f6-4fe4-9544-02330b99f4ea)/>
+| | ![WhatsApp Image 2026-03-23 at 12 19 12 PM (5)](https://github.com/user-attachments/assets/7177a68f-c092-4522-b69c-273eaa2b812f)/>
 | **Autor** | Luis |
