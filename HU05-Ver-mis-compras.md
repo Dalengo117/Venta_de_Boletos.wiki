@@ -8,6 +8,5 @@
 | | * Para cada compra mostrar: evento, fecha del evento, boletas por zona, total pagado, estado |
 | | * Diferenciar visualmente los estados: RESERVADA (amarillo), PAGADA (verde), CANCELADA (rojo) |
 | | * Si no hay compras, mostrar mensaje "No hay compras registradas" |
-| **Mockup / Interfaz** |<img width="1086" height="827" alt="image" src="https://github.com/user-attachments/assets/95caad08-fd27-4899-aca3-c8a966b364ba" />|
-| |<img width="1096" height="576" alt="image" src="https://github.com/user-attachments/assets/49d30526-fed6-49a3-bc5e-6a632336ec77" />|
+| **Mockup / Interfaz** |<![WhatsApp Image 2026-03-23 at 12 19 12 PM (6)](https://github.com/user-attachments/assets/b6e18c5f-8ccf-46be-9414-8ae52dc58c6d)/>
 | **Autor** | Luis |
