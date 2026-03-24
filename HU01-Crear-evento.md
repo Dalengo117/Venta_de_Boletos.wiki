@@ -7,6 +7,5 @@
 | | * La fecha del evento no puede ser anterior a la fecha actual |
 | | * Todos los campos obligatorios deben estar diligenciados (nombre, fecha, hora, lugar, patrocinador, total boletas, boletas por zona) |
 | | * Al guardar, el evento debe quedar disponible en el listado de eventos |
-| **Mockup / Interfaz** |<img width="903" height="568" alt="image" src="https://github.com/user-attachments/assets/03ec9886-e150-445d-9cfa-a2b9bf90c2ef" />|
-||<img width="886" height="740" alt="image" src="https://github.com/user-attachments/assets/dc116bb9-c705-412a-8594-78b525c1d82a" />|
+| **Mockup / Interfaz** |<![WhatsApp Image 2026-03-23 at 12 19 11 PM](https://github.com/user-attachments/assets/58c20aea-6133-4177-8993-657c9b541b48)/>|
 | **Autor** | Daniel |
