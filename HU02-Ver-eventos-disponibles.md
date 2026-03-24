@@ -7,6 +7,7 @@
 | | * Si un evento no tiene boletas disponibles en alguna zona, debe indicar "AGOTADO" |
 | | * Incluir un botón/enlace "Reservar" por cada evento que redirija a la pantalla de compra |
 | | * Si no hay eventos, mostrar mensaje "No hay eventos disponibles en este momento" |
-| **Mockup / Interfaz** |<img width="1331" height="678" alt="image" src="https://github.com/user-attachments/assets/3f9c82fd-6108-4cef-9720-2511955fe702" />|
+| **Mockup / Interfaz** |<![WhatsApp Image 2026-03-23 at 1 17 11 PM](https://github.com/user-attachments/assets/367066d7-d5ab-4e12-a179-b4f4d55d1c21)
+/>|
 | |  |
 | **Autor** | Daniel |
